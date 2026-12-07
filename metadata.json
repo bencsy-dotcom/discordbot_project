@@ -1,0 +1,6 @@
+{
+  "name": "white eyes — Discord Bot",
+  "description": "Black and white Discord moderation and audit logging bot created by yasu, featuring /timeout, /kick, /antispam, and /set_logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
